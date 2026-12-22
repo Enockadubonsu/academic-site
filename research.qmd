@@ -6,70 +6,91 @@ title: "Research"
 Research Program
 :::
 
-My work spans three interconnected areas: **statistical methodology for fairness and equity in clinical AI**, **missing data and survival analysis methods**, and **public health data science in Sub-Saharan Africa**, alongside a developing interest in **network and epidemic modeling**. All projects use reproducible workflows in R and Quarto.
+I develop and apply statistical methods for clinical and population health data. My dissertation is on **Bayesian compositional data analysis**. Alongside it, I work on **how clinical prediction models perform in small patient subgroups**, **survival and missing data methods**, and **public health surveillance and field studies**. I use reproducible workflows, mainly in R and Quarto.
 
 ::: {.node-divider}
 <span></span>
 :::
 
-## 1. Algorithmic Fairness in Clinical AI
+## 1. Compositional Data Analysis (Dissertation)
 
-### The V(S) Vulnerability-Based Bias Detection Framework
+### Bayesian Inference for Serum Fatty Acids
 
-Clinical prediction models frequently perform well on aggregate metrics while failing specific subpopulations — elderly patients, racial minorities, and groups with limited data representation. I've developed the **V(S) framework**, a vulnerability-indexed approach that integrates multi-attribute utility theory and game-theoretic threshold optimization to detect and quantify this kind of subgroup bias.
+Fatty acids are often reported as percentages of a total, so an increase in one forces a decrease in the others. The conclusions of a study can then depend on whether the data are analyzed as percentages or as concentrations. My dissertation, advised by Dr. Dean Billheimer, uses log-ratio methods and Bayesian models to study this problem in data from the National Health and Nutrition Examination Survey (NHANES), drawing on what is known about fatty acid metabolism to inform the priors.
 
-Validated on two independent datasets — the *UNM Trauma Registry* (n = 3,132) and *MIMIC-III ICU Mortality Data* (n = 46,476) — the framework surfaced a striking failure mode: Random Forest showed sharp performance degradation in elderly patients (AUC 0.636 vs. 0.909 for logistic regression; *p* = 0.031) that standard explainability tools like SHAP missed.
-
-[Target: *Statistics in Medicine*]{.badge .badge-secondary}
+I also built **CoDA Explorer**, an interactive R Shiny app for teaching compositional data analysis.
 
 ---
 
-## 2. Missing Data Methods
+## 2. Clinical Prediction Models in Small Subgroups
 
-### MNAR Sensitivity Analysis and Tipping-Point Frameworks
+### The V(S) Vulnerability Index
 
-Missing data are pervasive in clinical and public health research. This work focuses on:
+A clinical prediction model can perform well overall and still be unreliable for a small or rare group of patients. The **V(S) index** flags subgroups where comparable models disagree, and weighs that disagreement by clinical severity. I developed it on MIMIC-IV (65,078 patients) and validated it externally on eICU-CRD (188,230 admissions from 208 hospitals), covering 158 prespecified subgroups.
 
-- **Multiple imputation** under MAR and MNAR assumptions
-- **Tipping-point analysis** for how sensitive conclusions are to departures from MAR
-- **Two-stage multiple imputation** for complex survey data, including DHS missing-hemoglobin outcomes
+I am now extending the work with hierarchical models for subgroups too small to assess reliably on their own.
 
-Applied to clinical trial data (target: *BMC Medical Research Methodology*) and to childhood anemia analyses using Demographic and Health Survey (DHS) data.
+[Preprint: arXiv:2609.37064](https://arxiv.org/abs/2609.37064)
 
 ---
 
-## 3. Public Health Data Science in Sub-Saharan Africa & Beyond
+## 3. Survival Analysis and Missing Data
 
-### PHEM Capacity Building — Africa CDC
+### Timing of First Alzheimer's Neuroimaging
 
-A **systematic landscape analysis** of Public Health Emergency Management (PHEM) competency-based training programs across African Member States, PRISMA 2020-aligned, examining training gaps, workforce capacity, and implementation fidelity.
+With Joshua Korley (University of South Carolina), I studied when patients receive their first MRI, using data on 20,867 participants from the National Alzheimer's Coordinating Center. We fitted Bayesian multilevel accelerated failure time models with death before MRI as a competing event, and checked the results with frequentist models. Presented at AAIC 2026.
+
+[Preprint: arXiv:2609.33293](https://arxiv.org/abs/2609.33293)
+
+### MNAR Sensitivity Analysis
+
+When data may be missing not at random, conclusions can rest on assumptions that cannot be tested. I work on **multiple imputation** and **tipping-point analysis**, which show how far those assumptions would have to shift before a study's conclusion changes. Applications include clinical trial data and national health surveys.
+
+### TSGap
+
+I am a co-author of **TSGap**, an open-source Python library that simulates missing data in time series so that imputation methods can be compared fairly. It was approved through pyOpenSci peer review in November 2026.
+
+[PyPI](https://pypi.org/project/tsgap/) · [GitHub](https://github.com/feruzoripov/tsgap)
+
+---
+
+## 4. Public Health Surveillance and Field Studies
+
+### FluNetNg-P Influenza Surveillance Study: Lagos, Nigeria
+
+[Current]{.badge .badge-live}
+
+A cluster-randomized pilot of participatory influenza surveillance, with 400 participants in 20 communities. I lead data management and biostatistics: the REDCap system, the statistical analysis plan, mixed-model analyses suited to a small number of clusters, and the R Shiny dashboards used to monitor the study.
+
+### HIV Testing Program: Arizona Department of Health Services
+
+During my 2026 internship, I built four Power BI dashboards for Arizona's CDC-funded HIV Testing Program, covering testing volume, demographics, care linkage, and the PrEP cascade. I also mapped the state's surveillance variables to CDC's national HIV monitoring and evaluation standard.
+
+### Public Health Emergency Management: Africa CDC
+
+I contribute to a PRISMA 2020 evidence review supporting a workforce competency framework for the continent. The team screened 739 records and grouped findings from 31 included studies into 12 competency domains. An abstract was accepted at CPHIA 2026.
 
 ### Childhood Anemia in Sub-Saharan Africa
 
-Prevalence and predictors of anemia among children under five across Ghana, Nigeria, and Tanzania, using pooled DHS data (n ≈ 47,919). Methods: Generalized Estimating Equations (GEE) for within-country clustering, two-stage multiple imputation for missing hemoglobin values, and country-stratified and pooled models with interaction terms.
+This study examines maternal media exposure and anemia in children aged 6 to 59 months in Ghana, Nigeria, and Tanzania, using Demographic and Health Survey data on 42,944 children. It uses generalized estimating equations and a two-stage multiple imputation approach for missing hemoglobin values.
 
-[APHA 2026 — accepted for oral presentation]{.badge .badge-live}
-
-### Domestic HIV Surveillance — Arizona Department of Health Services
-
-Alongside the Africa-focused work, I build Power BI dashboards and a surveillance-to-national-data-dictionary crosswalk for Arizona's CDC-funded HIV Testing Program, covering testing volume, demographics, care linkage, and PrEP cascade metrics.
+[Preprint: medRxiv 2026.09.08.26362530](https://doi.org/10.64898/2026.09.08.26362530)
 
 ---
 
-## 4. Network Analysis and Epidemic Modeling
+## 5. Network Models
 
 ### Variational EM for ERGM Mixture Models
 
-Applying variational EM algorithms for Exponential Random Graph Model (ERGM) mixture models across three datasets — the Add Health Study, the Copenhagen Networks Study, and the Colorado Springs HIV transmission network — to examine latent community structure and disease spread in social networks.
-
-### Bayesian Nonparametric Epidemic Modeling
-
-A developing interest in **Gaussian process priors** for stochastic epidemic modeling, particularly for settings with sparse or irregularly observed outbreak data common in low-resource health systems.
+With collaborators at Mercer University, I work on variational EM algorithms for mixtures of exponential random graph models. We apply them to the Add Health Study, the Copenhagen Networks Study, and the Colorado Springs HIV transmission network to examine community structure and disease spread.
 
 ---
 
 ## Software & Reproducibility
 
-Code and reproducible workflows are on [GitHub](https://github.com/Enockadubonsu). I contribute to **TSGap**, an open-source Python library for composable time-series missingness simulation, separating missingness mechanisms (MCAR/MAR/MNAR) from patterns for imputation-method benchmarking.
+Code is on [GitHub](https://github.com/Enockadubonsu).
 
-Key tools: `mice`, `survival`, `randomForest`, `xgboost`, `survey`, `geepack`, `brms`, `ggplot2`, R Markdown, Quarto, LaTeX.
+- **R:** `survival`, `survey`, `lme4`, `mice`, `brms`, `geepack`, `compositions`, Shiny
+- **SAS:** macro language, PROC SQL, PHREG, ODS
+- **Python:** pandas, scikit-learn, PyTorch
+- **Other:** Stan, REDCap, Power BI, Git, Quarto, LaTeX

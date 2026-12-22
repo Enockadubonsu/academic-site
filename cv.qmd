@@ -4,15 +4,16 @@ title: "Curriculum Vitae"
 
 [Download full CV (PDF)](assets/cv_adu_bonsu.pdf){.btn .btn-primary target="_blank"}
 
-The summary below covers the highlights — the PDF has full detail on positions, publications, and service.
+The summary below covers the highlights. The PDF has full detail on positions, projects, publications, and service.
 
 ------------------------------------------------------------------------
 
 ## Education
 
-**PhD, Biostatistics** · University of Arizona, Tucson, AZ *(2024 – expected 2028)*
+**PhD, Biostatistics** · University of Arizona, Tucson, AZ *(2024 – expected 2028)*\
+Dissertation: Bayesian Compositional Data Analysis for Serum Fatty Acid Inference
 
-**MS, Statistics** · Western Michigan University, Kalamazoo, MI *(2024)*
+**MS, Statistics; Graduate Certificate, Biostatistics** · Western Michigan University, Kalamazoo, MI *(2024)*
 
 **BSc, Mathematics** · University of Mines and Technology, Tarkwa, Ghana *(2018)*
 
@@ -20,57 +21,63 @@ The summary below covers the highlights — the PDF has full detail on positions
 
 ## Current Positions
 
-**Research Analyst** · Africa CDC *(2024–present)*\
-Systematic landscape analysis of PHEM competency-based training programs across African Member States. PRISMA 2020-aligned.
+**Data Management and Biostatistics Lead** · FluNetNg-P Participatory Influenza Surveillance Study, University of Arizona / Lagos, Nigeria *(Aug 2026 – present)*\
+REDCap data system, statistical analysis plan, mixed-model and multiple-imputation analyses, and R Shiny dashboards for a cluster-randomized pilot with 400 participants in 20 communities.
 
-**Bio BI Analyst (Intern)** · Arizona Department of Health Services, HIV Prevention Program *(2026–present)*\
-Power BI dashboards and data-dictionary crosswalk for Arizona's CDC-funded HIV Testing Program.
-
-**Education Lead (Intern)** · Envision by WorldStrides *(2025–present)*\
-Leads a multidisciplinary team delivering STEM curricula across robotics, medicine, and forensic science tracks.
-
-------------------------------------------------------------------------
-
-## Research Interests
-
-- Algorithmic fairness and bias detection in clinical AI
-- Survival analysis and nonparametric methods
-- Missing data: MICE, MNAR sensitivity, tipping-point frameworks
-- Bayesian nonparametric methods and Gaussian process priors
-- Childhood anemia and maternal health in Sub-Saharan Africa
-- Public health emergency management capacity in Africa
+**Research Assistant** · Africa CDC Public Health Emergency Management Initiative, University of Arizona team *(2024 – present)*\
+Screening, data extraction, and data management for a PRISMA 2020 evidence review of workforce competencies (739 records screened, 31 studies included).
 
 ------------------------------------------------------------------------
 
 ## Prior Experience
 
-**Statistical Programmer** · Department of Mathematics, Western Michigan University *(2024)*
+**Bio BI Analyst (Intern)** · Arizona Department of Health Services, HIV Prevention Program *(May – Aug 2026)*\
+Four Power BI dashboards for a CDC-funded HIV testing program, and a crosswalk from state surveillance variables to CDC's national HIV monitoring and evaluation variables.
 
-**Statistical Researcher** · WorldStrides Educational Travel *(2022–2024)*
+**Education Lead and Statistical Researcher (seasonal)** · WorldStrides *(2023 – 2026)*\
+Led more than 20 educators and program staff delivering STEM programs.
 
-**Data Analyst / Survey Monitor** · Ghana Statistical Service *(2018–2022)*\
-National census and health-survey operations; statistical consulting with the World Bank, UNICEF, WHO, and WFP.
+**Statistical Programmer** · Department of Mathematics, Western Michigan University *(May – Aug 2024)*\
+Adaptive algorithms for online algebra assessments and a randomized question bank in R.
+
+**Instructor of Record, Calculus I and Finite Mathematics** · Western Michigan University *(2023 – 2024)*
+
+**Data Analyst / Survey Monitor** · Ghana Statistical Service *(2018 – 2022)*\
+Data collection quality, cleaning, and analysis for the national census and for surveys with the World Bank, UNICEF, WHO, and WFP.
 
 ------------------------------------------------------------------------
 
 ## Skills
 
-**Statistical software:** R (tidyverse, survival, mice, randomForest, xgboost, geepack, brms, survey), LaTeX, Quarto, R Markdown
+**Programming:** SAS (macro language, PROC SQL, PHREG, REG, FREQ, MEANS, SGPLOT, ODS), R (survival, survey, lme4, mice, Stan, ggplot2, Shiny), Python (pandas, scikit-learn, PyTorch), SQL, SPSS
 
-**Methods:** Survival analysis, GEE, multiple imputation, MNAR sensitivity, ML (Random Forest, XGBoost, SVM, LASSO), network analysis (ERGM), Bayesian nonparametrics, algorithmic fairness
+**Statistical methods:** Cluster-randomized study analysis, linear and generalized linear mixed models, survival analysis (Cox, accelerated failure time, competing risks), Bayesian hierarchical modeling, multiple imputation, MNAR sensitivity analysis, prediction-model validation, complex survey analysis, compositional data analysis
+
+**Research systems:** REDCap, Power BI, Git and GitHub, high-performance computing, Quarto, LaTeX, statistical analysis plans, CONSORT reporting
 
 ------------------------------------------------------------------------
 
-## Awards
+## Research Interests
 
-- Zuckerman Family Foundation Scholarship — University of Arizona (2026)
-- Outstanding Excellence in Cultural Diversity Certificate — Western Michigan University (2024)
+- Compositional data analysis and Bayesian modeling
+- Reliability and fairness of clinical prediction models in small subgroups
+- Survival analysis and nonparametric methods
+- Missing data: multiple imputation, MNAR sensitivity analysis, tipping-point methods
+- Public health surveillance and global child health
+
+------------------------------------------------------------------------
+
+## Service and Awards
+
+- Peer reviewer: Journal of Statistics and Data Science Education (2025 – present), PLOS ONE (2026)
+- Zuckerman Family Foundation Scholarship, University of Arizona (2026)
+- Outstanding Excellence in Cultural Diversity Certificate, Western Michigan University (2024)
 
 ------------------------------------------------------------------------
 
 ## Contact
 
 Email: [enocka@arizona.edu](mailto:enocka@arizona.edu)\
-GitHub: [github.com/adubonsuenock](https://github.com/Enockadubonsu)\
+GitHub: [github.com/Enockadubonsu](https://github.com/Enockadubonsu)\
 Google Scholar: [scholar.google.com](https://scholar.google.com/citations?user=bfxCKm0AAAAJ&hl=en)\
 LinkedIn: [linkedin.com/in/enock-adu-bonsu](https://www.linkedin.com/in/enock-adu-bonsu-0b2115161)

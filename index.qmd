@@ -6,6 +6,9 @@ about:
   template: trestles
   image-shape: round
   links:
+    - icon: file-earmark-text
+      text: CV (PDF)
+      href: assets/cv_adu_bonsu.pdf
     - icon: envelope
       text: Email
       href: mailto:enocka@arizona.edu
@@ -22,62 +25,88 @@ about:
 
 ## About
 
-I am a PhD student in Biostatistics at the **University of Arizona**, working at the intersection of algorithmic fairness, missing data methods, and public health data science. Before Arizona, I earned an MS in Statistics from **Western Michigan University** and a BSc in Mathematics from the University of Mines and Technology (Ghana), and spent several years as a survey statistician with the **Ghana Statistical Service**, working on national census and health-survey projects.
+I am a PhD student in Biostatistics at the **University of Arizona**, advised by Dr. Dean Billheimer. My dissertation develops Bayesian methods for compositional data, with an application to serum fatty acids in NHANES. I also study how clinical prediction models can fail in small patient subgroups even when their overall performance looks good.
 
-My current research develops game-theoretic frameworks for detecting hidden subgroup bias in clinical prediction models. Alongside that, I work with Africa CDC on public health emergency management capacity building, and with the **Arizona Department of Health Services** on HIV surveillance data infrastructure.
+My applied work covers trial analysis, missing data, survival analysis, and public health surveillance. Most recently I managed the data and led the statistical analysis for a cluster-randomized influenza surveillance pilot in Lagos, Nigeria, and built HIV testing dashboards at the **Arizona Department of Health Services**. Before Arizona, I earned an MS in Statistics from **Western Michigan University** and spent four years with the **Ghana Statistical Service** on national census and health surveys.
 
 :::: {.stat-strip}
 ::: {.stat}
-[55]{.stat-number}
-[African Member States]{.stat-label}
+[20]{.stat-number}
+[communities in a cluster-randomized flu pilot]{.stat-label}
 :::
 
 ::: {.stat}
-[46K+]{.stat-number}
-[ICU patients analyzed]{.stat-label}
+[253K]{.stat-number}
+[critical-care records in subgroup study]{.stat-label}
 :::
 
 ::: {.stat}
-[48K]{.stat-number}
+[43K]{.stat-number}
 [children in DHS anemia study]{.stat-label}
 :::
 ::::
 
 ---
 
-## Current Roles
+## Experience
 
 ::: {.role-card}
-[Research Analyst]{.role-title} · [current]{.badge .badge-live}\
-[Africa Centres for Disease Control and Prevention]{.role-org}
+[Data Management & Biostatistics Lead]{.role-title} · [current]{.badge .badge-live}\
+[FluNetNg-P Influenza Surveillance Study, University of Arizona / Lagos, Nigeria]{.role-org}
 
-Leading a systematic landscape analysis of Public Health Emergency Management competency-based training programs across African Member States, PRISMA 2020-aligned.
+Designed the REDCap system for a 20-community cluster-randomized pilot with 400 participants and more than 3,300 weekly illness reports. Wrote the statistical analysis plan with the PI, led the mixed-model and multiple-imputation analyses in R, and built Shiny dashboards to monitor enrollment, retention, and data quality.
 :::
 
 ::: {.role-card}
-[Bio BI Analyst (Intern)]{.role-title} · [current]{.badge .badge-live}\
+[Bio BI Analyst (Intern)]{.role-title} · May – Aug 2026\
 [Arizona Department of Health Services, HIV Prevention Program]{.role-org}
 
-Building Power BI dashboards and a data-dictionary crosswalk supporting Arizona's CDC-funded HIV Testing Program surveillance and reporting.
+Built four Power BI dashboards for Arizona's CDC-funded HIV Testing Program, covering testing, demographics, care linkage, and PrEP. Mapped the state surveillance extract to CDC's national HIV monitoring and evaluation variables to support federal reporting.
 :::
 
 ::: {.role-card}
-[Education Lead (Intern)]{.role-title} · [current]{.badge .badge-live}\
-[Envision by WorldStrides]{.role-org}
+[Research Assistant]{.role-title} · [current]{.badge .badge-live}\
+[Africa CDC Public Health Emergency Management Initiative, University of Arizona team]{.role-org}
 
-Leading a multidisciplinary team delivering STEM curricula across robotics, medicine, and forensic science tracks.
+Contributing to a PRISMA 2020-aligned review of emergency management competencies (739 records screened, 31 studies included). Built the records database, did the largest share of data extraction, and cleaned the final dataset.
 :::
+
+::: {.role-card}
+[Data Analyst / Survey Monitor]{.role-title} · 2018 – 2022\
+[Ghana Statistical Service]{.role-org}
+
+Worked on data collection, quality assurance, and analysis for the national census and for surveys run with the World Bank, UNICEF, WHO, and WFP, including the 2019 Ghana Malaria Indicator Survey.
+:::
+
+I have also taught calculus and finite mathematics at Western Michigan University, and worked summers with WorldStrides (2023 – 2026), most recently as Education Lead for a STEM program team of more than 20.
+
+---
+
+## Technical Skills
+
+- **Programming:** R (survival, survey, lme4, mice, Shiny), SAS (including macros and survival analysis), Python, SQL, Stan
+- **Trials and study design:** statistical analysis plans, cluster-randomized trials, mixed models, sensitivity analysis, CONSORT reporting
+- **Methods:** survival and competing-risks analysis, multiple imputation and MNAR sensitivity analysis, Bayesian hierarchical models, complex survey analysis, prediction-model validation
+- **Data and reporting:** REDCap, Power BI, Git, Quarto, LaTeX, high-performance computing
+
+---
+
+## Selected Work
+
+- **Subgroup vulnerability in clinical AI.** An index for flagging patient subgroups where similar models disagree, studied in MIMIC-IV and eICU-CRD. [Preprint, arXiv:2609.37064](https://arxiv.org/abs/2609.37064)
+- **Timing of first Alzheimer's neuroimaging.** A Bayesian time-to-event analysis of 20,867 participants from the National Alzheimer's Coordinating Center, with Joshua Korley. [Preprint, arXiv:2609.33293](https://arxiv.org/abs/2609.33293)
+- **TSGap.** A Python library for simulating missing data in time series, used to benchmark imputation methods. Co-author; approved through pyOpenSci peer review. [PyPI](https://pypi.org/project/tsgap/) · [GitHub](https://github.com/feruzoripov/tsgap)
+- **Childhood anemia in Sub-Saharan Africa.** A study of maternal media exposure and anemia in Ghana, Nigeria, and Tanzania using DHS data. [Preprint, medRxiv](https://doi.org/10.64898/2026.09.08.26362530)
 
 ---
 
 ## Research Interests
 
-- **Algorithmic fairness** in clinical AI and prediction models
-- **Missing data** — multiple imputation, MNAR sensitivity analysis, tipping-point frameworks
+- **Compositional data analysis** and Bayesian modeling
+- **Reliability and fairness** of clinical prediction models in small subgroups
+- **Missing data:** multiple imputation, MNAR sensitivity analysis, tipping-point methods
 - **Survival analysis** and nonparametric methods
-- **Bayesian nonparametrics & network models** — Gaussian process priors, ERGM mixture models, epidemic modeling
-- **Global child & maternal health** — anemia and nutrition in Sub-Saharan Africa
-- **Public health emergency management** capacity building in Africa
+- **Public health surveillance** and global child health
 
 ---
 
@@ -85,28 +114,25 @@ Leading a multidisciplinary team delivering STEM curricula across robotics, medi
 
 **PhD, Biostatistics** · University of Arizona *(2024 – expected 2028)*
 
-**MS, Statistics** · Western Michigan University *(2024)*
+**MS, Statistics; Graduate Certificate, Biostatistics** · Western Michigan University *(2024)*
 
 **BSc, Mathematics** · University of Mines and Technology, Ghana *(2018)*
 
 ---
 
-## Selected Affiliations
+## Service & Memberships
 
-| Organization | Role |
-|---|---|
-| Africa CDC | Research Analyst, PHEM Capacity Building |
-| Arizona Department of Health Services | Bio BI Analyst (Intern), HIV Prevention Program |
-| Ghana Statistical Service | Data Monitor/Field Supervisor |
-| World Bank / UNICEF / WHO / WFP | Statistical Researcher |
-| Journal of Statistics and Data Science Education | Peer Reviewer |
+- **Peer reviewer:** Journal of Statistics and Data Science Education (since 2025), PLOS ONE (2026)
+- **Faculty search committee member:** Department of Epidemiology and Biostatistics, University of Arizona (2026)
+- **Member:** American Statistical Association, International Biometric Society, Society for Epidemiologic Research, International Society for Clinical Biostatistics
 
 ---
 
 ## News & Updates
 
+- **Nov 2026** — TSGap was approved through pyOpenSci peer review.
+- **2026** — Abstract on emergency management competencies accepted at the Conference on Public Health in Africa (CPHIA 2026).
+- **Sep 2026** — Posted a preprint on subgroup vulnerability in clinical AI to [arXiv](https://arxiv.org/abs/2609.37064).
+- **Sep 2026** — Posted a preprint on maternal media exposure and childhood anemia to [medRxiv](https://doi.org/10.64898/2026.09.08.26362530).
 - **2026** — Presented at the Alzheimer's Association International Conference (AAIC) on timing of first Alzheimer's neuroimaging.
 - **2026** — Awarded the Zuckerman Family Foundation Scholarship, Mel and Enid Zuckerman College of Public Health, University of Arizona.
-- **2026** — Began Bio BI Analyst internship with the Arizona Department of Health Services HIV Prevention Program.
-- **2024** — Began PhD in Biostatistics at the University of Arizona.
-- **2024** — Received Outstanding Excellence in Cultural Diversity Certificate, Western Michigan University.
